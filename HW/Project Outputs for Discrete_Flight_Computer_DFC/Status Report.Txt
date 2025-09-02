@@ -1,0 +1,28 @@
+Project Outputs Generation Report
+---------------------------------
+Start Output Generation At 16:04:23 On 03/07/2025
+
+Output: Gerber X2 Files
+Type  : GerberX2
+From  : Variant [[No Variations]] of PCB Document [DFC.PcbDoc]
+   Generated File[DFC_Copper_Signal_Top.gbr]
+   Generated File[DFC_Copper_Signal_1.gbr]
+   Generated File[DFC_Copper_Signal_2.gbr]
+   Generated File[DFC_Copper_Signal_Bot.gbr]
+   Generated File[DFC_Legend_Top.gbr]
+   Generated File[DFC_Legend_Bot.gbr]
+   Generated File[DFC_Soldermask_Top.gbr]
+   Generated File[DFC_Soldermask_Bot.gbr]
+   Generated File[DFC_Paste_Top.gbr]
+   Generated File[DFC_Paste_Bot.gbr]
+   Generated File[DFC_Profile.gbr]
+   Generated File[DFC_NPTH_Drill.gbr]
+   Generated File[DFC_PTH_Drill.gbr]
+   Generated File[DFC.EXTREP]
+   Generated File[DFC.REP]
+
+
+Files Generated   : 15
+Documents Printed : 0
+
+Finished Output Generation At 16:04:27 On 03/07/2025

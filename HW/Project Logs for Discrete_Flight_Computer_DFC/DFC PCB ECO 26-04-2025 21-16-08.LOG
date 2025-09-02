@@ -1,0 +1,22 @@
+Added Component: Designator=JP?(HEADER1x2PITCH100)
+Add component (AddParameter): Name = "Design Item ID"; Value = "HEADER_2X1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Made By"; Value = "Brennan Swanton"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reviewed By"; Value = "Carter Allen"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Source"; Value = "Connectors.SchLib"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetIC3_1 Pin=IC3-2
+Added Pin To Net: NetName=3v3 Pin=JP?-1
+Added Pin To Net: NetName=SWITCH Pin=JP?-2
+Change Class Name : Old Net Name=Sheet1 New Net Name=DFC
+Added Member To Class: ClassName=DFC Member=Component C2 GRM188R60J106ME47D
+Added Member To Class: ClassName=DFC Member=Component C3 C0805C103K5RACTU
+Added Member To Class: ClassName=DFC Member=Component IC3 74LVC1G74GT,115
+Added Member To Class: ClassName=DFC Member=Component JP? HEADER_2X1
+Added Member To Class: ClassName=DFC Member=Component R2 ERJ3EKF1002V
+Added Member To Class: ClassName=DFC Member=Component R4 ERJ3EKF1002V
+Added Member To Class: ClassName=DFC Member=Component R5 10K
+Added Member To Class: ClassName=DFC Member=Component R6 100K
+Added Member To Class: ClassName=DFC Member=Component R8 ERJ-2RKF1000X
+Added Member To Class: ClassName=DFC Member=Component R10 RC0402FR-071KL
+Added Member To Class: ClassName=DFC Member=Component R11 ERJ3EKF1002V
+Added Member To Class: ClassName=DFC Member=Component U2 LMC555CMM/NOPB
+Added Member To Class: ClassName=DFC Member=Component U4 MAX6816EUS+T

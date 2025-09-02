@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=SET_1 Pin=R7-5
+Removed Pin From Net: NetName=SET_2 Pin=R7-6
+Removed Pin From Net: NetName=SET_4 Pin=R7-7
+Removed Pin From Net: NetName=SET_8 Pin=R7-8
+Added Pin To Net: NetName=SET_8 Pin=R7-5
+Added Pin To Net: NetName=SET_4 Pin=R7-6
+Added Pin To Net: NetName=SET_2 Pin=R7-7
+Added Pin To Net: NetName=SET_1 Pin=R7-8
+Added Member To Class: ClassName=Sheet1 Member=Component R10 CRCW060313K0FKEA

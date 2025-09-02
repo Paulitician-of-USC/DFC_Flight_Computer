@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=3v3 Pin=IC3-6
+Added Pin To Net: NetName=3v3 Pin=IC3-7
+Added Member To Class: ClassName=DFC Member=Component C1 C0805C103K5RACTU
+Added Member To Class: ClassName=DFC Member=Component JP2 HEADER_2X1

@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=GND Pin=R9-1
+Removed Pin From Net: NetName=GND Pin=R10-1
+Removed Member From Class: ClassName=Sheet1 Member=R9
+Removed Member From Class: ClassName=Sheet1 Member=R10
+Removed Member From Class: ClassName=Sheet1 Member=SW2
+Added Member To Class: ClassName=Sheet1 Member=Component R5 ERJ3EKF1002V
+Added Member To Class: ClassName=Sheet1 Member=Component U1 CD4040BM96
